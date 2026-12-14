@@ -7,9 +7,7 @@ Smoke detectors rely primarily on adubile alerts, which can ineffective for indi
 - [Project Proposal](Documentation/Safer-Signal-Project-Proposal.pdf) — full design: schematics, PCB layout, enclosure, and system architecture
 
 
-
-<img width="1681" height="582" alt="Software Design Flow Chart drawio" src="https://github.com/user-attachments/assets/63d1e4c3-ee70-416b-8941-23ebd848d977" />
-
+<img width="1682" height="582" alt="Software Design Flow Chart drawio" src="https://github.com/user-attachments/assets/391a4dea-a577-4d1a-ab9e-578863c5c411" />
 
 
 ## Main Components
