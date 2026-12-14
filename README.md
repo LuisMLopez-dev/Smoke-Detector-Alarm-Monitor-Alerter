@@ -4,7 +4,7 @@ Smoke detectors rely primarily on adubile alerts, which can ineffective for indi
 
 ## Documentation
 - [Project Brochure](Documentation/Safer-Signal-Brochure.pdf) — product overview and problem statement
-- [Project Proposal](Documentation/Safer-Signal-Proposal.pdf) — full design: schematics, PCB layout, enclosure, and system architecture
+- [Project Proposal](Documentation/Safer-Signal-Project-Proposal.pdf) — full design: schematics, PCB layout, enclosure, and system architecture
 
 ## Main Components
 1. Listener Unit
