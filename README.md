@@ -6,9 +6,11 @@ Smoke detectors rely primarily on adubile alerts, which can ineffective for indi
 - [Project Brochure](Documentation/Safer-Signal-Brochure.pdf) — product overview and problem statement
 - [Project Proposal](Documentation/Safer-Signal-Project-Proposal.pdf) — full design: schematics, PCB layout, enclosure, and system architecture
 
+
+
 <img width="1681" height="582" alt="Software Design Flow Chart drawio" src="https://github.com/user-attachments/assets/63d1e4c3-ee70-416b-8941-23ebd848d977" />
 
-<img width="552" height="742" alt="High-Level Block Diagram drawio" src="https://github.com/user-attachments/assets/99721705-4783-43f2-aa3b-66d4e62e6986" />
+
 
 ## Main Components
 1. Listener Unit
@@ -35,12 +37,15 @@ Transmits alert status via:
 - Activates a vibration motor to alert the user through pulsed vibrations
 - Designed to provide immediate personal alerts
 
-<img width="802" height="932" alt="Low-Level Block Diagram drawio" src="https://github.com/user-attachments/assets/30d86488-9341-477a-8221-63076717d7ec" />
-
 ### Smartphone Application
 - Connects to the listener unit via BLE
 - Receives alarm notifications in real time
 - Utilizes vibration and high-priority notifications to alert the user
+
+
+
+<img width="802" height="932" alt="Low-Level Block Diagram drawio" src="https://github.com/user-attachments/assets/30d86488-9341-477a-8221-63076717d7ec" />
+
 
 ## Subsystem Testing
 The folder named Subsystem Testing contains the files for the individual subsystems of the listener unit and alarm units broken down into their core tasks. This allows us to test each subsystem to ensure that it works as intended and makes it easier for us to make any changes if needed.
