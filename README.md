@@ -43,8 +43,8 @@ Transmits alert status via:
 ### System Architecture
 <img width="802" height="932" alt="Low-Level Block Diagram drawio" src="https://github.com/user-attachments/assets/30d86488-9341-477a-8221-63076717d7ec" />
 
-## Subsystem Testing
-The folder named Subsystem Testing contains the files for the individual subsystems of the listener unit and alarm units broken down into their core tasks. This allows us to test each subsystem to ensure that it works as intended and makes it easier for us to make any changes if needed.
-
 ## Tech Stack
 ESP32-S3-DevKit-LiPo by Olimex (Arduino IDE), ESP-NOW, BLE (NimBLE-Arduino), C/C++, Autodesk Fusion (schematics/PCB/enclosures), Android Studio (Android app, iOS app is a potential future development)
+
+## Subsystem Testing
+The folder named Subsystem Testing contains the files for the individual subsystems of the listener unit and alarm units broken down into their core tasks. This allows us to test each subsystem to ensure that it works as intended and makes it easier for us to make any changes if needed. Please read the README in that folder for more specific information about the testing, and all testing photos are located in the proposal, which can be accessed above with the link or through the Documentation folder.
