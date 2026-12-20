@@ -43,6 +43,17 @@ Transmits alert status via:
 ### System Architecture
 <img width="802" height="932" alt="Low-Level Block Diagram drawio" src="https://github.com/user-attachments/assets/30d86488-9341-477a-8221-63076717d7ec" />
 
+## Final Working Prototype Videos
+Below are videos of the prototype working both in and outside of the enclosures, both with and without a USB-C connection showcasing the portability and battery backup system
+
+https://github.com/user-attachments/assets/44bc85f1-88d8-4c58-a7e4-bba835d376fc
+
+https://github.com/user-attachments/assets/2a3f839e-b913-4ef3-980d-7ebacf430364
+
+https://github.com/user-attachments/assets/ec2205c7-1d85-469f-96db-1b30861113c6
+
+https://github.com/user-attachments/assets/ef77006e-0ff9-4290-b11e-d4517bb13057
+
 ## Tech Stack
 ESP32-S3-DevKit-LiPo by Olimex (Arduino IDE), ESP-NOW, BLE (NimBLE-Arduino), C/C++, Autodesk Fusion (schematics/PCB/enclosures), Android Studio (Android app, iOS app is a potential future development)
 
