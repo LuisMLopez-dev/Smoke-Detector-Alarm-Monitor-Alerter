@@ -22,35 +22,12 @@ These test sketches are to isolate and validate the subsystems' functionality an
 ## Subsystem Testing Videos
 Below are all of the videos of the subsystem testing that were performed based on the files located in this sub-folder.
 
-
-
-
-
-
-
-
-
-https://github.com/user-attachments/assets/61c9d90b-ccba-435e-84a3-6080dbcab313
-
-
-
-
-
 https://github.com/user-attachments/assets/1e066a59-2c07-4392-9ec7-a8e28cb5691a
 
 
 
 
-
-
-
-
-
-
-
-
-
-
+https://github.com/user-attachments/assets/61c9d90b-ccba-435e-84a3-6080dbcab313
 
 https://github.com/user-attachments/assets/199268a4-e915-4c5b-8df0-6fd5147815cc
 
