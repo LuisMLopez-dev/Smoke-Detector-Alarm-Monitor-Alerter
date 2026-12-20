@@ -20,16 +20,13 @@ Very few inline comments are used within the code itself because these sketches 
 These test sketches are to isolate and validate the subsystems' functionality and behavior, not to break down the system architecture. 
 
 ## Subsystem Testing Videos
-Below are all of the videos of the subsystem testing that were performed based on the files located in this sub-folder.
+Below are videos of important subsystem testing and full integration that were performed based on the files located in this sub-folder.
 
+### T3 Pattern Detecion
 https://github.com/user-attachments/assets/1e066a59-2c07-4392-9ec7-a8e28cb5691a
 
-
-
-
-https://github.com/user-attachments/assets/61c9d90b-ccba-435e-84a3-6080dbcab313
-
+### Verification of working DC vibration puck and it's circuit with ongoing wireless communication
 https://github.com/user-attachments/assets/199268a4-e915-4c5b-8df0-6fd5147815cc
 
-
-
+### Full integration of all subsystems including Android Smartphone App
+https://github.com/user-attachments/assets/61c9d90b-ccba-435e-84a3-6080dbcab313
