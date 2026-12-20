@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/846a07d1-b1ea-4f2c-a8bc-ce6dd06891be
-
 ## Overview
 The files contained in this subfolder, Subsystem Testing, are several microcontroller test sketches of the subsystems used in the project/product.
 
