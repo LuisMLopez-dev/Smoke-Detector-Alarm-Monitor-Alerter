@@ -25,7 +25,7 @@ Below are videos of important subsystem testing and full integration that were p
 ### T3 Pattern Detecion
 https://github.com/user-attachments/assets/1e066a59-2c07-4392-9ec7-a8e28cb5691a
 
-### Verification of working DC vibration puck and it's circuit with ongoing wireless communication
+### Verification of working DC vibration puck circuit, LED array, with ongoing wireless communication being performed
 https://github.com/user-attachments/assets/199268a4-e915-4c5b-8df0-6fd5147815cc
 
 ### Full integration of all subsystems including Android Smartphone App
